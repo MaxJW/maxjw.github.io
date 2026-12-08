@@ -152,8 +152,8 @@ export const projects: Project[] = [
 		name: 'Invites',
 		url: 'https://invites.maxwilson.co.uk/',
 		linkText: 'invites.maxwilson.co.uk',
-		summary: 'One link in the group chat. Guests tap their own name to RSVP, no account needed.',
-		detail: "Its Halloween photobooth posts each photo strip straight into the event's gallery.",
+		summary:
+			'Plan events with friends from one link in the group chat. Guests RSVP by tapping their name, with no account to make.',
 		stack: ['React Router', 'Cloudflare Workers', 'D1', 'R2'],
 		alt: "Invites' landing page",
 		color: '#0878b8'
