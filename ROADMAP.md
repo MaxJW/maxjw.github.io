@@ -57,7 +57,7 @@ The 2026 redesign of maxwilson.co.uk. Design reference: the "A1.2a" board on the
 - [x] `DEPLOY_HOOK_URL` secret set on `maxwilson` (2026-12-08); deploys with the next push
 - [x] Cron tested end to end on 2026-12-08: with the schedule set to every two minutes, the 22:08 UTC run called the deploy hook, the build deployed at 22:09 and reset the schedule to `17 5 * * *` from `wrangler.jsonc`
 - [x] Deleted `.github/workflows/daily-rebuild.yml` (2026-12-08)
-- [ ] Remove the `DEPLOY_HOOK_URL` GitHub repo secret (Settings → Secrets and variables → Actions); nothing uses it now
+- [x] Removed the `DEPLOY_HOOK_URL` GitHub repo secret (2026-12-08)
 - [x] Copy pass by Max (2026-12-08): shorter intro; Work headlines describe the products (Hertility in the present tense); Adarma bullets name the team size and the Splunk work; MMM renamed Max's Magic Mirror (Raspberry Pi 5, Rust); emojipop removed from Also Built
 - [x] Second copy round by Max (2026-12-08): Hertility bullets trimmed and reordered (the subscription figure and the repo-size bullet removed); Let Tech entry rewritten from his LinkedIn, with verb-led bullets
 - [x] Design pass against an "LLM UI smells" checklist (2026-12-08): section headings in Figtree instead of small monospace caps (monospace kept for dates, years and stat figures; locations moved to Figtree); per-role reading lines in Work removed; coloured bars above project names removed; hyphenated words in Work headlines and bullets no longer break across lines. Max kept the stack marquee and the gradient scroll bar in the dock. The parked ideas from the October review are dropped: Max considers the site finished
