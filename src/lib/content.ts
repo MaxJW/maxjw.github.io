@@ -56,15 +56,17 @@ export const roles: Role[] = [
 		url: 'https://hertilityhealth.com/',
 		title: 'Full stack developer',
 		period: 'Oct 2024 – now',
-		location: 'London · Remote',
+		location: 'Remote (London)',
 		summary:
-			'Reproductive health care, built across web, iOS and Android, from the patient apps to the clinic tools.',
+			"A women's health company. Patients take an at-home hormone test, get a personalised report, and book follow-up care with clinicians, on web, iOS and Android.",
 		highlights: [
-			'Led the move of a core patient data domain into a new service: designed the data model, migrated the full history, and proved old and new matched before switching over',
-			"Created the company's shared React component library, from design tokens to visual regression tests and releases",
-			'Built a partner referral service from scratch on AWS serverless, with signed requests and guaranteed delivery',
-			'Co-built the backend for the redesigned results report',
-			'Built the AI agent tools the team uses to investigate tickets and write pull requests'
+			"Built two new backend services: an event-driven service for patients' health plans, and a serverless partner integration (AWS Lambda, SQS, DynamoDB).",
+			'Designed and built a real-time 3D virtual office from scratch (three.js, WebSockets, Node on AWS). It now replaces a £6,000-a-year subscription for the whole company.',
+			"Started the company's React component library, with Storybook, visual regression tests and automated releases. It is now used across the customer web app and the clinical dashboard.",
+			"Owned the backend for a redesigned results report, which turns each patient's hormone test results into a personalised report.",
+			"Ran the company's AI training for all staff, and built the agent tools our engineers use to investigate bugs and write pull requests.",
+			'Delivered five e-commerce launches in one month, including one that went from ticket to production in 2 working days.',
+			"Nearly halved the main web app's build time by cutting its repo from 650 MB to 128 MB."
 		],
 		stack: [
 			'TypeScript',
@@ -76,6 +78,7 @@ export const roles: Role[] = [
 			'Postgres',
 			'AWS',
 			'Terraform',
+			'three.js',
 			'Shopify'
 		]
 	},

@@ -52,7 +52,7 @@ The 2026 redesign of maxwilson.co.uk. Design reference: the "A1.2a" board on the
 
 - [x] Daily contributions refresh: `npm run build:fresh` refreshes the snapshot on every Cloudflare build; the script keeps the last snapshot if GitHub is unreachable, the token is missing, or the newest 21 days are empty
 - [x] Max's intro (`intro` in `src/lib/content.ts`, hidden while empty)
-- [ ] Optional: one public number for the Hertility role
+- [x] Hertility entry rewritten by Max on 2026-12-08: new location, blurb, seven bullets with public figures, three.js added to the stack
 - [x] Dependencies updated 2026-12-08 (SvelteKit 3.5.2, Svelte 5.60, Vite 8.4, Tailwind 4.3.5, Wrangler 4.172); npm audit clean. TypeScript stays on 6.0 until svelte-check and typescript-eslint support 7
 - [x] Daily rebuild moved to Cloudflare: the `maxwilson` Worker now has a script, `worker/index.js`, with a Cron Trigger at 05:17 UTC that POSTs the deploy hook in its `DEPLOY_HOOK_URL` secret. Its fetch handler only returns `env.ASSETS.fetch(request)`: assets are still served without invoking it, browser navigations to missing pages get `404.html` directly (compatibility date after 2025-04-01), and other unmatched requests get the same 404 through the binding. Checked locally with `wrangler dev`: 404 page, status and `_headers` unchanged. A failed hook call throws, so it shows as an error in the Worker's logs
 - [ ] Set the `DEPLOY_HOOK_URL` secret on `maxwilson` (needs Max), then deploy
