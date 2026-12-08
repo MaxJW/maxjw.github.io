@@ -3,14 +3,14 @@
 	import Icon from './Icon.svelte';
 </script>
 
-<section aria-labelledby="also-built" class="page pt-28">
-	<h2 id="also-built" class="label mb-4">Also built</h2>
+<section aria-labelledby="also-built" class="page pt-section">
+	<h2 id="also-built" class="label mb-6">Also built</h2>
 	<ul class="border-line border-b">
 		{#each alsoBuilt as item (item.name)}
 			<li class="reveal">
 				<a class="row" href={item.url}>
-					<span class="text-muted font-mono text-sm">{item.year}</span>
-					<span class="text-item font-semibold">{item.name}</span>
+					<span class="text-muted text-caption font-mono">{item.year}</span>
+					<span class="text-lead font-semibold">{item.name}</span>
 					<span class="text-soft text-body hidden md:block">{item.summary}</span>
 					<span class="text-muted text-meta hidden md:block">{item.stack}</span>
 					<span class="arrow"><Icon name="arrow" size={18} /></span>
@@ -28,7 +28,7 @@
 		align-items: baseline;
 		position: relative;
 		isolation: isolate;
-		padding: 22px 0;
+		padding: 24px 0;
 		border-top: 1px solid var(--color-line);
 		color: var(--color-text);
 	}
@@ -38,7 +38,7 @@
 		position: absolute;
 		inset: 1px -12px 0;
 		z-index: -1;
-		border-radius: 10px;
+		border-radius: var(--radius-media);
 		transition: background 0.2s ease;
 	}
 

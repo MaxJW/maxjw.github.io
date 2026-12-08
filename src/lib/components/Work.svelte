@@ -18,8 +18,8 @@
 	{/if}
 {/snippet}
 
-<section id="work" class="page pt-28">
-	<h2 class="label mb-4">Work</h2>
+<section id="work" class="page pt-section">
+	<h2 class="label mb-6">Work</h2>
 
 	{#each roles as role (role.company)}
 		<article class="role">
@@ -28,12 +28,12 @@
 					<a href={role.url} class="text-text hover:text-white">{role.company}</a>
 				</h3>
 				<p class="text-soft text-body mt-1.5">{role.title}</p>
-				<p class="text-muted mt-3.5 font-mono text-sm leading-relaxed">{role.period}</p>
-				<p class="text-muted mt-1 text-sm">{role.location}</p>
+				<p class="text-muted text-caption mt-4 font-mono leading-relaxed">{role.period}</p>
+				<p class="text-muted text-meta mt-1">{role.location}</p>
 				{#if role.note}<p class="text-muted text-meta mt-3">{role.note}</p>{/if}
 			</div>
 			<div>
-				<p class="text-xl leading-relaxed">{@render linked(role.summary, role.summaryLink)}</p>
+				<p class="text-lead leading-relaxed">{@render linked(role.summary, role.summaryLink)}</p>
 				<ul>
 					{#each role.highlights as highlight (highlight)}<li>{@render words(highlight)}</li>{/each}
 				</ul>
@@ -47,8 +47,8 @@
 			<h3 class="text-title font-semibold">{education.school}</h3>
 		</div>
 		<div>
-			<p class="text-xl">{education.degree}</p>
-			<p class="text-muted mt-1.5 font-mono text-sm">{education.period}</p>
+			<p class="text-lead">{education.degree}</p>
+			<p class="text-muted text-caption mt-1.5 font-mono">{education.period}</p>
 		</div>
 	</article>
 </section>
@@ -78,12 +78,12 @@
 		margin-top: 24px;
 		display: flex;
 		flex-direction: column;
-		gap: 14px;
+		gap: 16px;
 	}
 
 	li {
 		position: relative;
-		padding-left: 22px;
+		padding-left: 24px;
 		font-size: var(--text-body);
 		line-height: 1.55;
 		color: var(--color-soft);

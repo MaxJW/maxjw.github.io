@@ -27,7 +27,7 @@
 		<h1 id="name" class="name settle">Max Wilson</h1>
 
 		<div class="meta">
-			<p class="settle late text-muted text-lg text-balance sm:text-xl">
+			<p class="settle late text-muted text-body sm:text-lead text-balance">
 				Full stack developer at <a href="https://hertilityhealth.com/">Hertility Health</a> · Fife, Scotland
 			</p>
 			<nav id="hero-links" aria-label="Elsewhere" class="flex flex-wrap gap-2.5">
@@ -148,7 +148,7 @@
 		height: 48px;
 		align-items: center;
 		justify-content: center;
-		border-radius: 12px;
+		border-radius: var(--radius-media);
 		border: 1px solid var(--color-edge);
 		background: var(--color-panel);
 		color: var(--color-soft);

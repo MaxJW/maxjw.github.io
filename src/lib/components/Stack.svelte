@@ -19,7 +19,7 @@
 	.stack {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 10px 22px;
+		gap: 12px 24px;
 	}
 
 	li {

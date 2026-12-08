@@ -12,11 +12,11 @@
 <section aria-label="In short" class="border-line border-y">
 	<dl class="max-w-page mx-auto grid grid-cols-1 md:grid-cols-3">
 		<div class="cell">
-			<dt class="text-muted order-2 mt-2 text-base">in industry</dt>
+			<dt class="text-muted text-meta order-2 mt-2">in industry</dt>
 			<dd class="figure"><Counter value={String(years)} /> yrs</dd>
 		</div>
 		<div class="cell">
-			<dt class="text-muted order-2 mt-2 text-base">contributions in the last year</dt>
+			<dt class="text-muted text-meta order-2 mt-2">contributions in the last year</dt>
 			<dd class="figure"><Counter value={total.toLocaleString('en-GB')} /></dd>
 		</div>
 		<div class="cell justify-center">

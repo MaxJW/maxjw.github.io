@@ -2,8 +2,8 @@
 	import { email, links } from '#lib/content.ts';
 </script>
 
-<footer class="page pt-36 pb-20">
-	<p class="label mb-5">Say hello</p>
+<footer class="page pt-section pb-20">
+	<p class="label mb-6">Say hello</p>
 	<a class="mail" href="mailto:{email}">{email}</a>
 	<nav aria-label="Elsewhere" class="mt-12 flex flex-wrap gap-x-7 gap-y-2">
 		{#each links.filter((link) => link.icon !== 'mail') as link (link.href)}

@@ -24,12 +24,12 @@
 
 {#snippet details(project: Project)}
 	{#if project.detail}
-		<p class="text-muted mt-3 text-base leading-relaxed">{project.detail}</p>
+		<p class="text-muted text-meta mt-3 leading-relaxed">{project.detail}</p>
 	{/if}
 	<div class="mt-6">
 		<Stack items={project.stack} label="Built with" />
 	</div>
-	<a class="visit mt-auto inline-flex items-center gap-1.5 pt-5 pb-1 text-base" href={project.url}>
+	<a class="visit text-meta mt-auto inline-flex items-center gap-1.5 pt-5 pb-1" href={project.url}>
 		{project.linkText}<Icon name="arrow" size={16} />
 	</a>
 {/snippet}
@@ -46,13 +46,13 @@
 	</a>
 {/snippet}
 
-<section id="projects" class="page pt-36">
-	<h2 class="label mb-8">Personal projects</h2>
+<section id="projects" class="page pt-section">
+	<h2 class="label mb-6">Personal projects</h2>
 
 	<article class="lead" style:--accent={lead.color}>
 		<div class="text">
 			<h3 class="text-headline leading-none font-semibold tracking-tight">{lead.name}</h3>
-			<p class="text-soft mt-5 text-xl leading-relaxed">{lead.summary}</p>
+			<p class="text-soft text-lead mt-5 leading-relaxed">{lead.summary}</p>
 			{@render details(lead)}
 		</div>
 		{@render shot(lead, '(min-width: 1200px) 640px, (min-width: 860px) 54vw, calc(100vw - 98px)')}
@@ -77,10 +77,10 @@
 	.lead {
 		display: grid;
 		grid-template-columns: minmax(0, 1fr);
-		gap: 36px;
+		gap: 32px;
 		align-items: center;
-		padding: 36px 24px 24px;
-		border-radius: 20px;
+		padding: var(--spacing-gutter);
+		border-radius: var(--radius-panel);
 		border: 1px solid var(--color-line);
 		background: var(--color-panel);
 	}
@@ -94,8 +94,8 @@
 	@media (min-width: 860px) {
 		.lead {
 			grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-			gap: 56px;
-			padding: 40px 40px 40px 48px;
+			gap: 64px;
+			padding: 40px;
 		}
 	}
 
@@ -131,7 +131,7 @@
 		display: block;
 		width: 100%;
 		overflow: clip;
-		border-radius: 12px;
+		border-radius: var(--radius-media);
 		border: 1px solid color-mix(in oklab, var(--accent) 22%, var(--color-edge));
 		box-shadow: 0 24px 60px rgb(0 0 0 / 0.4);
 	}
