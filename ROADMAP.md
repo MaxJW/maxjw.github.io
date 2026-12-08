@@ -38,7 +38,7 @@ The 2026 redesign of maxwilson.co.uk. Design reference: the "A1.2a" board on the
 - [x] Assets-only Worker `maxwilson` (`wrangler.jsonc`) on the custom domain `maxwilson.co.uk`; the workers.dev address is off
 - [x] `static/_headers`: one-year immutable cache for `/_app/immutable/*`, security headers, shorter caches for icons and the logo sprite
 - [x] Workers Builds connected to `main`: build `npm run build:fresh` (refreshes contributions, then builds), deploy `npx wrangler deploy`, build cache on, `GITHUB_TOKEN` build secret (classic token, `read:user`)
-- [x] Daily rebuild: `.github/workflows/daily-rebuild.yml` calls the `main` deploy hook (`DEPLOY_HOOK_URL` repo secret) at 05:17 UTC. GitHub pauses scheduled workflows after 60 days without repo activity; re-enable from the Actions tab
+- [x] Daily rebuild: `.github/workflows/daily-rebuild.yml` calls the `main` deploy hook (`DEPLOY_HOOK_URL` repo secret) at 05:17 UTC. Being replaced by a Cloudflare Cron Trigger (Phase 4) because GitHub pauses scheduled workflows after 60 days without a commit
 - [x] DNS: the four GitHub Pages A records on the apex were deleted and the Worker custom domain created its own record; `www` redirects to the apex with a Cloudflare redirect rule; subdomain sites (marvel, todo, photo, mpsheet, start, woodys) are untouched and still on GitHub Pages
 - [x] GitHub Pages cannot be turned off for a `username.github.io` repo, so its custom domain was removed and `docs/` now only redirects `maxjw.github.io` to maxwilson.co.uk. Project sites without subdomains (mototek, NoContextQuotes, tfthelper) work again at `maxjw.github.io/<repo>`
 - [x] Lighthouse on the live domain: performance 99 to 100, accessibility 100, SEO 100. Best practices is 96 because Cloudflare Web Analytics injects a beacon that logs a console error where it is blocked; Max chose to keep analytics for now
@@ -51,5 +51,9 @@ The 2026 redesign of maxwilson.co.uk. Design reference: the "A1.2a" board on the
 ## Phase 4: keep it current
 
 - [x] Daily contributions refresh: `npm run build:fresh` refreshes the snapshot on every Cloudflare build; the script keeps the last snapshot if GitHub is unreachable, the token is missing, or the newest 21 days are empty
-- [ ] Max's intro (`intro` in `src/lib/content.ts`, hidden while empty)
+- [x] Max's intro (`intro` in `src/lib/content.ts`, hidden while empty)
 - [ ] Optional: one public number for the Hertility role
+- [x] Dependencies updated 2026-12-08 (SvelteKit 3.5.2, Svelte 5.60, Vite 8.4, Tailwind 4.3.5, Wrangler 4.172); npm audit clean. TypeScript stays on 6.0 until svelte-check and typescript-eslint support 7
+- [x] Daily rebuild moved to Cloudflare: the `maxwilson` Worker now has a script, `worker/index.js`, with a Cron Trigger at 05:17 UTC that POSTs the deploy hook in its `DEPLOY_HOOK_URL` secret. Its fetch handler only returns `env.ASSETS.fetch(request)`: assets are still served without invoking it, browser navigations to missing pages get `404.html` directly (compatibility date after 2025-04-01), and other unmatched requests get the same 404 through the binding. Checked locally with `wrangler dev`: 404 page, status and `_headers` unchanged. A failed hook call throws, so it shows as an error in the Worker's logs
+- [ ] Set the `DEPLOY_HOOK_URL` secret on `maxwilson` (needs Max), then deploy
+- [ ] Once a cron run has triggered a build, delete `.github/workflows/daily-rebuild.yml` and the `DEPLOY_HOOK_URL` GitHub repo secret

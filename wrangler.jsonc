@@ -1,11 +1,14 @@
 {
 	"$schema": "./node_modules/wrangler/config-schema.json",
 	"name": "maxwilson",
+	"main": "worker/index.js",
 	"compatibility_date": "2026-10-26",
 	"assets": {
 		"directory": "./build",
+		"binding": "ASSETS",
 		"not_found_handling": "404-page"
 	},
+	"triggers": { "crons": ["17 5 * * *"] },
 	"routes": [{ "pattern": "maxwilson.co.uk", "custom_domain": true }],
 	"observability": { "enabled": true }
 }
