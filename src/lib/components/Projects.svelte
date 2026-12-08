@@ -51,7 +51,6 @@
 
 	<article class="lead" style:--accent={lead.color}>
 		<div class="text">
-			<span class="bar" aria-hidden="true"></span>
 			<h3 class="text-headline leading-none font-semibold tracking-tight">{lead.name}</h3>
 			<p class="text-soft mt-5 text-xl leading-relaxed">{lead.summary}</p>
 			{@render details(lead)}
@@ -66,8 +65,7 @@
 					project,
 					'(min-width: 1200px) 368px, (min-width: 900px) 31vw, calc(100vw - 48px)'
 				)}
-				<span class="bar mt-8" aria-hidden="true"></span>
-				<h3 class="text-title leading-tight font-semibold tracking-tight">{project.name}</h3>
+				<h3 class="text-title mt-8 leading-tight font-semibold tracking-tight">{project.name}</h3>
 				<p class="text-soft text-body mt-3 leading-relaxed">{project.summary}</p>
 				{@render details(project)}
 			</article>
@@ -118,15 +116,6 @@
 		display: flex;
 		flex-direction: column;
 		align-items: flex-start;
-	}
-
-	.bar {
-		display: block;
-		width: 40px;
-		height: 4px;
-		margin-bottom: 20px;
-		border-radius: 2px;
-		background: var(--accent);
 	}
 
 	.visit {

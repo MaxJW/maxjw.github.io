@@ -31,7 +31,6 @@ The 2026 redesign of maxwilson.co.uk. Design reference: the "A1.2a" board on the
 - [x] Hero photo: a blurred 375-byte placeholder is inlined so the tile never shows a black box; the grid has a CSS mask hole where the photo sits, and the photo rises and fades with the grid wave, and `src/lib/client/hero-entrance.js` measures the first on-screen week so the wave starts there, then copies the delay of the column behind the photo. Photo and project screenshots are served at exact widths and quality 80
 - [x] Let Tech's summary links MyRentalCV (`summaryLink` on a role)
 - [x] Contributions snapshot refreshed on 2026-10-27 (3,403 in the last year)
-- [ ] Further ideas from the review, not started: a Linux desktop strip for Harbour, drip and emojipop with a click-to-play clip; a print stylesheet and a PDF CV; stack logos in Work's sticky column, with education on one line; an engineer's footer (last updated, page size, view source)
 
 ## Phase 2: move hosting to Cloudflare (done 2026-10-27)
 
@@ -55,5 +54,6 @@ The 2026 redesign of maxwilson.co.uk. Design reference: the "A1.2a" board on the
 - [x] Hertility entry rewritten by Max on 2026-12-08: new location, blurb, seven bullets with public figures, three.js added to the stack
 - [x] Dependencies updated 2026-12-08 (SvelteKit 3.5.2, Svelte 5.60, Vite 8.4, Tailwind 4.3.5, Wrangler 4.172); npm audit clean. TypeScript stays on 6.0 until svelte-check and typescript-eslint support 7
 - [x] Daily rebuild moved to Cloudflare: the `maxwilson` Worker now has a script, `worker/index.js`, with a Cron Trigger at 05:17 UTC that POSTs the deploy hook in its `DEPLOY_HOOK_URL` secret. Its fetch handler only returns `env.ASSETS.fetch(request)`: assets are still served without invoking it, browser navigations to missing pages get `404.html` directly (compatibility date after 2025-04-01), and other unmatched requests get the same 404 through the binding. Checked locally with `wrangler dev`: 404 page, status and `_headers` unchanged. A failed hook call throws, so it shows as an error in the Worker's logs
-- [ ] Set the `DEPLOY_HOOK_URL` secret on `maxwilson` (needs Max), then deploy
+- [x] `DEPLOY_HOOK_URL` secret set on `maxwilson` (2026-12-08); deploys with the next push
 - [ ] Once a cron run has triggered a build, delete `.github/workflows/daily-rebuild.yml` and the `DEPLOY_HOOK_URL` GitHub repo secret
+- [x] Design pass against an "LLM UI smells" checklist (2026-12-08): section headings in Figtree instead of small monospace caps (monospace kept for dates, years and stat figures; locations moved to Figtree); per-role reading lines in Work removed; coloured bars above project names removed; hyphenated words in Work headlines and bullets no longer break across lines. Max kept the stack marquee and the gradient scroll bar in the dock. The parked ideas from the October review are dropped: Max considers the site finished

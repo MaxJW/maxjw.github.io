@@ -3,12 +3,18 @@
 	import Stack from './Stack.svelte';
 </script>
 
+{#snippet words(text: string)}
+	{#each text.split(/(\S+-\S+)/) as part, i (i)}{#if i % 2}<span class="whitespace-nowrap">
+				{part}
+			</span>{:else}{part}{/if}{/each}
+{/snippet}
+
 {#snippet linked(text: string, link?: { text: string; url: string })}
 	{#if link && text.includes(link.text)}
 		{@const [before, ...after] = text.split(link.text)}
-		{before}<a href={link.url}>{link.text}</a>{after.join(link.text)}
+		{@render words(before)}<a href={link.url}>{link.text}</a>{@render words(after.join(link.text))}
 	{:else}
-		{text}
+		{@render words(text)}
 	{/if}
 {/snippet}
 
@@ -22,16 +28,14 @@
 					<a href={role.url} class="text-text hover:text-white">{role.company}</a>
 				</h3>
 				<p class="text-soft text-body mt-1.5">{role.title}</p>
-				<p class="text-muted mt-3.5 font-mono text-sm leading-relaxed">
-					{role.period}<br />{role.location}
-				</p>
+				<p class="text-muted mt-3.5 font-mono text-sm leading-relaxed">{role.period}</p>
+				<p class="text-muted mt-1 text-sm">{role.location}</p>
 				{#if role.note}<p class="text-muted text-meta mt-3">{role.note}</p>{/if}
-				<span class="read" aria-hidden="true"><span></span></span>
 			</div>
 			<div>
 				<p class="text-xl leading-relaxed">{@render linked(role.summary, role.summaryLink)}</p>
 				<ul>
-					{#each role.highlights as highlight (highlight)}<li>{highlight}</li>{/each}
+					{#each role.highlights as highlight (highlight)}<li>{@render words(highlight)}</li>{/each}
 				</ul>
 				<div class="mt-7"><Stack items={role.stack} label="Technologies at {role.company}" /></div>
 			</div>
@@ -67,45 +71,6 @@
 			position: sticky;
 			top: 96px;
 			align-self: start;
-		}
-
-		@supports (animation-timeline: view()) {
-			.role {
-				view-timeline-name: --role;
-			}
-
-			.side .read {
-				display: block;
-			}
-
-			.read span {
-				animation: read linear both;
-				animation-timeline: --role;
-				animation-range: entry 100% exit 0%;
-			}
-		}
-	}
-
-	.read {
-		display: none;
-		width: 112px;
-		height: 2px;
-		margin-top: 22px;
-		border-radius: 2px;
-		background: var(--color-line);
-		overflow: clip;
-	}
-
-	.read span {
-		display: block;
-		height: 100%;
-		background: var(--color-accent);
-		transform-origin: left;
-	}
-
-	@keyframes read {
-		from {
-			transform: scaleX(0);
 		}
 	}
 
