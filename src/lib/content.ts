@@ -193,13 +193,6 @@ export const alsoBuilt: SmallProject[] = [
 		stack: 'C++ · QML'
 	},
 	{
-		year: 2026,
-		name: 'emojipop',
-		url: 'https://github.com/MaxJW/emojipop',
-		summary: 'Fast emoji picker for Plasma on Wayland',
-		stack: 'C++ · QML'
-	},
-	{
 		year: 2019,
 		name: "Max's Magic Mirror",
 		url: 'https://github.com/MaxJW/MMM',
