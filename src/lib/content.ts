@@ -130,8 +130,6 @@ export const projects: Project[] = [
 		linkText: 'monch.cooking',
 		summary:
 			"Plans the week's dinners from your own recipes, with one shopping list for the house.",
-		detail:
-			'Households share recipes and a weekly plan, with Stripe subscriptions behind the paid tier.',
 		stack: ['SvelteKit', 'Cloudflare Workers', 'D1', 'Stripe'],
 		alt: "Monch's landing page: Mondays are quick, Thursdays are bolognese",
 		color: '#d35b12'

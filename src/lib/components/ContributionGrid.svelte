@@ -55,8 +55,8 @@
 				}
 
 				rect:hover {
-					filter: brightness(1.6);
-					transition-duration: var(--duration-fast);
+					filter: brightness(1.4);
+					transition-duration: 0s;
 				}
 
 				rect:not([class]):hover {
