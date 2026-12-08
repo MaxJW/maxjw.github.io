@@ -34,7 +34,7 @@ export interface SmallProject {
 export const email = 'me@maxwilson.co.uk';
 
 export const intro =
-	"I have spent six years building software that people rely on. At Adarma that meant security tools, for customers to understand their risk and for analysts to act on threats. At Hertility it's healthcare: the apps patients use to manage their care, and the systems clinicians use behind the scenes. What I enjoy most is taking a feature from the pure datamodel all the way to the designing of how we present that information. Lately I've been doing that on my own projects, from Monch, a paid meal planning app, to tools for the Linux desktop.";
+	"I have spent six years building software that people rely on, first in security and now in healthcare. I love taking a feature from the data model all the way to how it's presented. Outside work I build the things my friends and I use, from a meal planner and an event organiser to a fantasy league for unreleased Steam games.";
 
 export const mainStack = [
 	'TypeScript',
@@ -58,7 +58,7 @@ export const roles: Role[] = [
 		period: 'Oct 2024 – now',
 		location: 'Remote (London)',
 		summary:
-			"A women's health company. Patients take an at-home hormone test, get a personalised report, and book follow-up care with clinicians, on web, iOS and Android.",
+			'Building the apps patients use to take an at-home hormone test, get a personalised report, and book follow-up care, and the dashboard clinicians use behind them.',
 		highlights: [
 			"Built two new backend services: an event-driven service for patients' health plans, and a serverless partner integration (AWS Lambda, SQS, DynamoDB).",
 			'Designed and built a real-time 3D virtual office from scratch (three.js, WebSockets, Node on AWS). It now replaces a £6,000-a-year subscription for the whole company.',
@@ -90,12 +90,12 @@ export const roles: Role[] = [
 		location: 'Edinburgh · hybrid',
 		note: 'IT intern here in summer 2019',
 		summary:
-			"Socket, Adarma's security operations platform: Svelte and TypeScript on the front, Go and PostgreSQL behind.",
+			"Worked on Socket, the platform Adarma's clients use to understand their risk and its analysts use to act on threats.",
 		highlights: [
 			'Built Socket Mission, which lets organisations prioritise threat scenarios, check their coverage and adapt their defences',
-			'Sole developer of Chronos, a serverless AWS app (Step Functions, Lambda, Python) automating joiner, mover and leaver workflows across Freshdesk, Azure AD, Jamf and AWS audit reports',
-			'Led a team of developers through delivery',
-			'Helped move off Splunk Phantom onto in-house tooling'
+			'Developed Chronos, a serverless AWS app (Step Functions, Lambda, Python) automating joiner, mover and leaver workflows across Freshdesk, Azure AD, Jamf and AWS audit reports',
+			'Managed a team of three developers working on Socket Mission, through mentoring and one-to-ones',
+			'Built key components in Python for the move from Splunk Phantom to an in-house solution'
 		],
 		stack: ['Svelte', 'TypeScript', 'Go', 'Python', 'PostgreSQL', 'AWS']
 	},
@@ -201,10 +201,10 @@ export const alsoBuilt: SmallProject[] = [
 	},
 	{
 		year: 2019,
-		name: 'MMM',
+		name: "Max's Magic Mirror",
 		url: 'https://github.com/MaxJW/MMM',
-		summary: 'A magic mirror-style dashboard that runs on a Raspberry Pi 1',
-		stack: 'SvelteKit'
+		summary: 'A magic mirror-style dashboard that runs on a Raspberry Pi 5',
+		stack: 'Rust'
 	}
 ];
 
