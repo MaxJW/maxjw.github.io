@@ -1,6 +1,7 @@
 import contributions from '#lib/data/contributions.json';
 
-export const cell = 30;
+export const cell = 31;
+export const radius = 4;
 export const step = 35;
 export const gap = step - cell;
 

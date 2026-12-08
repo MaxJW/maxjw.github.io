@@ -1,12 +1,19 @@
 <script lang="ts">
-	import { cell, height, weeks, width } from '#lib/contributions.ts';
+	import { cell, height, radius, weeks, width } from '#lib/contributions.ts';
 </script>
 
 <svg {width} {height} viewBox="0 0 {width} {height}" aria-hidden="true">
 	{#each weeks as { week, entrance, days } (week)}
 		<g style:--entrance={entrance}>
 			{#each days as { x, y, level } (y)}
-				<rect {x} {y} width={cell} height={cell} rx="6.5" class={level ? `l${level}` : undefined} />
+				<rect
+					{x}
+					{y}
+					width={cell}
+					height={cell}
+					rx={radius}
+					class={level ? `l${level}` : undefined}
+				/>
 			{/each}
 		</g>
 	{/each}
@@ -42,14 +49,18 @@
 
 			@media (hover: hover) {
 				rect {
-					transform-box: fill-box;
-					transform-origin: center;
-					transition: transform 0.6s var(--ease-spring);
+					transition:
+						filter 0.3s ease,
+						fill 0.3s ease;
 				}
 
 				rect:hover {
-					transform: scale(1.3);
-					transition-duration: 0.18s;
+					filter: brightness(1.6);
+					transition-duration: 0.06s;
+				}
+
+				rect:not([class]):hover {
+					fill: var(--color-edge);
 				}
 			}
 		}

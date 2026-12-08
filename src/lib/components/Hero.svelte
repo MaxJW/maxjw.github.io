@@ -94,7 +94,7 @@
 		width: var(--tile-size);
 		aspect-ratio: 1;
 		border: var(--scaled-gap) solid var(--color-ink);
-		border-radius: calc(16px * var(--zoom));
+		border-radius: calc(var(--radius-media) * var(--zoom));
 		background: var(--color-ink);
 		overflow: clip;
 		animation: rise-with-grid 0.8s var(--ease-glide) 0.45s backwards;
@@ -104,7 +104,7 @@
 		content: '';
 		position: absolute;
 		inset: 0;
-		border-radius: calc(11px * var(--zoom));
+		border-radius: calc(var(--radius-media) * var(--zoom) - var(--scaled-gap));
 		background: var(--placeholder) center / cover;
 		filter: blur(10px);
 		transform: scale(1.1);
@@ -115,7 +115,7 @@
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
-		border-radius: calc(11px * var(--zoom));
+		border-radius: calc(var(--radius-media) * var(--zoom) - var(--scaled-gap));
 		animation: focus 1.1s var(--ease-glide) backwards;
 	}
 
@@ -153,17 +153,20 @@
 		background: var(--color-panel);
 		color: var(--color-soft);
 		transition:
-			color 0.2s ease,
-			border-color 0.2s ease,
-			transform 0.2s ease;
+			color 0.15s ease,
+			background-color 0.15s ease,
+			transform 0.1s ease;
 		animation: rise 0.7s var(--ease-glide) backwards;
 		animation-delay: calc(0.45s + var(--i) * 60ms);
 	}
 
 	.icon:hover {
-		color: var(--color-white);
-		border-color: var(--color-accent);
-		transform: translateY(-2px);
+		background: var(--color-raised);
+		color: var(--color-accent);
+	}
+
+	.icon:active {
+		transform: scale(0.96);
 	}
 
 	.settle {
