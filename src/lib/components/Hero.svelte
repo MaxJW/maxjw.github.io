@@ -32,9 +32,9 @@
 			</p>
 			<nav id="hero-links" aria-label="Elsewhere" class="flex flex-wrap gap-2.5">
 				{#each links.filter((link) => link.hero) as link, i (link.href)}
-					<a class="icon" style:--i={i} href={link.href} aria-label={link.label}
-						><Icon name={link.icon} /></a
-					>
+					<a class="icon" style:--i={i} href={link.href} aria-label={link.label}>
+						<Icon name={link.icon} />
+					</a>
 				{/each}
 			</nav>
 		</div>
