@@ -61,12 +61,11 @@ export const roles: Role[] = [
 			'Building the apps patients use to take an at-home hormone test, get a personalised report, and book follow-up care, and the dashboard clinicians use behind them.',
 		highlights: [
 			"Built two new backend services: an event-driven service for patients' health plans, and a serverless partner integration (AWS Lambda, SQS, DynamoDB).",
-			'Designed and built a real-time 3D virtual office from scratch (three.js, WebSockets, Node on AWS). It now replaces a £6,000-a-year subscription for the whole company.',
+			'Designed and built a real-time 3D virtual office from scratch (three.js, WebSockets, Node on AWS), replacing an existing subscription for the whole company.',
 			"Started the company's React component library, with Storybook, visual regression tests and automated releases. It is now used across the customer web app and the clinical dashboard.",
-			"Owned the backend for a redesigned results report, which turns each patient's hormone test results into a personalised report.",
 			"Ran the company's AI training for all staff, and built the agent tools our engineers use to investigate bugs and write pull requests.",
-			'Delivered five e-commerce launches in one month, including one that went from ticket to production in 2 working days.',
-			"Nearly halved the main web app's build time by cutting its repo from 650 MB to 128 MB."
+			"Owned the backend for a redesigned results report, which turns each patient's hormone test results into a personalised report.",
+			'Delivered five e-commerce launches in one month'
 		],
 		stack: [
 			'TypeScript',
@@ -92,7 +91,7 @@ export const roles: Role[] = [
 		summary:
 			"Worked on Socket, the platform Adarma's clients use to understand their risk and its analysts use to act on threats.",
 		highlights: [
-			'Built Socket Mission, which lets organisations prioritise threat scenarios, check their coverage and adapt their defences',
+			'Built Socket Mission, which lets organisations prioritise threat scenarios, check their coverage, and adapt their defences',
 			'Developed Chronos, a serverless AWS app (Step Functions, Lambda, Python) automating joiner, mover and leaver workflows across Freshdesk, Azure AD, Jamf and AWS audit reports',
 			'Managed a team of three developers working on Socket Mission, through mentoring and one-to-ones',
 			'Built key components in Python for the move from Splunk Phantom to an in-house solution'
@@ -105,12 +104,13 @@ export const roles: Role[] = [
 		title: 'Software developer',
 		period: 'Jun 2020 – Mar 2021',
 		location: 'Edinburgh',
-		summary: 'Built and launched MyRentalCV, matching tenants with letting agents.',
+		summary:
+			'Built and launched MyRentalCV, a site that helps tenants find a home and letting agents find the right tenants.',
 		summaryLink: { text: 'MyRentalCV', url: 'https://www.myrentalcv.com/' },
 		highlights: [
-			"Responsive interfaces built from the UX team's Adobe XD designs",
-			'Vimeo integration for property video tours',
-			'Improvements to existing products, including River LPM'
+			"Turned the UX team's Adobe XD designs into responsive pages in ASP.NET",
+			'Integrated Vimeo for property video uploads, adding video tours to listings',
+			'Improved existing products, including River LPM'
 		],
 		stack: ['C#', 'ASP.NET', 'JavaScript']
 	}
