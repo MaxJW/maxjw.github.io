@@ -56,6 +56,8 @@
 	--radius-media: 12px;
 
 	--ease-glide: cubic-bezier(0.2, 0.8, 0.2, 1);
+	--duration-fast: 150ms;
+	--duration-slow: 350ms;
 }
 
 @utility page {
@@ -82,6 +84,7 @@
 	html {
 		scroll-behavior: smooth;
 		color-scheme: dark;
+		-webkit-tap-highlight-color: transparent;
 		background-color: var(--color-ink);
 		timeline-scope: --hero-links;
 	}
@@ -97,11 +100,17 @@
 	a {
 		color: var(--color-accent);
 		text-decoration: none;
-		transition: color 0.2s ease;
+		transition: color var(--duration-fast) ease;
 	}
 
-	a:hover {
-		color: var(--color-accent-soft);
+	@media (hover: hover) {
+		a:hover {
+			color: var(--color-accent-soft);
+		}
+
+		p a:hover {
+			text-decoration-color: currentColor;
+		}
 	}
 
 	p a {
@@ -109,10 +118,6 @@
 		text-decoration-thickness: 1px;
 		text-underline-offset: 0.22em;
 		text-decoration-color: color-mix(in oklab, var(--color-accent) 45%, transparent);
-	}
-
-	p a:hover {
-		text-decoration-color: currentColor;
 	}
 
 	h1,

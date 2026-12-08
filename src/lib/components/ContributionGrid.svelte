@@ -50,13 +50,13 @@
 			@media (hover: hover) {
 				rect {
 					transition:
-						filter 0.3s ease,
-						fill 0.3s ease;
+						filter var(--duration-slow) ease,
+						fill var(--duration-slow) ease;
 				}
 
 				rect:hover {
 					filter: brightness(1.6);
-					transition-duration: 0.06s;
+					transition-duration: var(--duration-fast);
 				}
 
 				rect:not([class]):hover {

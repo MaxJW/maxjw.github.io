@@ -122,8 +122,10 @@
 		color: color-mix(in oklab, var(--accent) 70%, white);
 	}
 
-	.visit:hover {
-		color: color-mix(in oklab, var(--accent) 40%, white);
+	@media (hover: hover) {
+		.visit:hover {
+			color: color-mix(in oklab, var(--accent) 40%, white);
+		}
 	}
 
 	.shot {
@@ -152,5 +154,13 @@
 		aspect-ratio: 16 / 10;
 		object-fit: cover;
 		object-position: top;
+		transition: filter var(--duration-slow) ease;
+	}
+
+	@media (hover: hover) {
+		.shot:hover :global(img) {
+			filter: brightness(1.08);
+			transition-duration: var(--duration-fast);
+		}
 	}
 </style>

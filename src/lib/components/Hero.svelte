@@ -153,16 +153,18 @@
 		background: var(--color-panel);
 		color: var(--color-soft);
 		transition:
-			color 0.15s ease,
-			background-color 0.15s ease,
-			transform 0.1s ease;
+			color var(--duration-fast) ease,
+			background-color var(--duration-fast) ease,
+			transform var(--duration-fast) ease;
 		animation: rise 0.7s var(--ease-glide) backwards;
 		animation-delay: calc(0.45s + var(--i) * 60ms);
 	}
 
-	.icon:hover {
-		background: var(--color-raised);
-		color: var(--color-accent);
+	@media (hover: hover) {
+		.icon:hover {
+			background: var(--color-raised);
+			color: var(--color-accent);
+		}
 	}
 
 	.icon:active {

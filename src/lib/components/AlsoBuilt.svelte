@@ -39,25 +39,27 @@
 		inset: 1px -12px 0;
 		z-index: -1;
 		border-radius: var(--radius-media);
-		transition: background 0.2s ease;
+		transition: background var(--duration-fast) ease;
 	}
 
-	.row:hover {
-		color: var(--color-white);
-	}
+	@media (hover: hover) {
+		.row:hover {
+			color: var(--color-white);
+		}
 
-	.row:hover::before {
-		background: var(--color-panel);
+		.row:hover::before {
+			background: var(--color-panel);
+		}
+
+		.row:hover .arrow {
+			transform: translate(2px, -2px);
+		}
 	}
 
 	.arrow {
 		display: inline-flex;
 		color: var(--color-accent);
-		transition: transform 0.2s ease;
-	}
-
-	.row:hover .arrow {
-		transform: translate(2px, -2px);
+		transition: transform var(--duration-fast) ease;
 	}
 
 	@media (min-width: 768px) {

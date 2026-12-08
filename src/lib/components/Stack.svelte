@@ -28,21 +28,21 @@
 		gap: 8px;
 		font-size: var(--text-meta);
 		color: var(--color-muted);
-		transition: color 0.25s ease;
+		cursor: default;
+		transition: color var(--duration-fast) ease;
 	}
 
 	li :global(svg) {
-		transition:
-			color 0.25s ease,
-			transform 0.25s var(--ease-glide);
+		transition: color var(--duration-fast) ease;
 	}
 
-	li:hover {
-		color: var(--color-text);
-	}
+	@media (hover: hover) {
+		li:hover {
+			color: var(--color-text);
+		}
 
-	li:hover :global(svg) {
-		color: var(--brand);
-		transform: scale(1.12);
+		li:hover :global(svg) {
+			color: var(--brand);
+		}
 	}
 </style>

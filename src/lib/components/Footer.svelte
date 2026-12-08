@@ -21,13 +21,15 @@
 		background: linear-gradient(var(--color-accent), var(--color-accent)) left 100% / 0% 3px
 			no-repeat;
 		transition:
-			background-size 0.45s var(--ease-glide),
-			color 0.2s ease;
+			background-size var(--duration-slow) var(--ease-glide),
+			color var(--duration-fast) ease;
 		overflow-wrap: anywhere;
 	}
 
-	.mail:hover {
-		color: var(--color-white);
-		background-size: 100% 3px;
+	@media (hover: hover) {
+		.mail:hover {
+			color: var(--color-white);
+			background-size: 100% 3px;
+		}
 	}
 </style>

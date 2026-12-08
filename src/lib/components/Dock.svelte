@@ -71,16 +71,18 @@
 		background: currentColor;
 		transform: scaleX(0);
 		transform-origin: right;
-		transition: transform 0.35s var(--ease-glide);
+		transition: transform var(--duration-slow) var(--ease-glide);
 	}
 
-	.nav:hover {
-		color: var(--color-white);
-	}
+	@media (hover: hover) {
+		.nav:hover {
+			color: var(--color-white);
+		}
 
-	.nav:hover::after {
-		transform: scaleX(1);
-		transform-origin: left;
+		.nav:hover::after {
+			transform: scaleX(1);
+			transform-origin: left;
+		}
 	}
 
 	.progress {

@@ -81,8 +81,10 @@
 		animation: marquee 48s linear infinite;
 	}
 
-	.marquee:hover .track {
-		animation-play-state: paused;
+	@media (hover: hover) {
+		.marquee:hover .track {
+			animation-play-state: paused;
+		}
 	}
 
 	li {
@@ -93,6 +95,7 @@
 		font-weight: 500;
 		color: var(--color-soft);
 		white-space: nowrap;
+		cursor: default;
 	}
 
 	@keyframes marquee {
