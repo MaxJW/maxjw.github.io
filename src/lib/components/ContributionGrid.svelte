@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { cell, height, radius, weeks, width } from '#lib/contributions.ts';
+	import { cell, gap, height, radius, weeks, width } from '#lib/contributions.ts';
 </script>
 
-<svg {width} {height} viewBox="0 0 {width} {height}" aria-hidden="true">
+<svg {width} {height} viewBox="0 0 {width} {height}" style:--gap="{gap}px" aria-hidden="true">
 	{#each weeks as { week, entrance, days } (week)}
 		<g style:--entrance={entrance}>
 			{#each days as { x, y, level } (y)}
@@ -48,19 +48,19 @@
 			}
 
 			@media (hover: hover) {
+				/* An invisible stroke as wide as the gap lets neighbouring squares meet, so the
+				   pointer always has a square under it. */
 				rect {
-					transition:
-						filter var(--duration-slow) ease,
-						fill var(--duration-slow) ease;
+					stroke: transparent;
+					stroke-width: var(--gap);
+					transform-box: fill-box;
+					transform-origin: center;
+					transition: transform var(--duration-spring) var(--ease-spring);
 				}
 
 				rect:hover {
-					filter: brightness(1.4);
+					transform: scale(1.3);
 					transition-duration: 0s;
-				}
-
-				rect:not([class]):hover {
-					fill: var(--color-edge);
 				}
 			}
 		}
