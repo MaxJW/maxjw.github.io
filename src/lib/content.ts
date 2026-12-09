@@ -91,9 +91,8 @@ export const roles: Role[] = [
 		summary:
 			"Worked on Socket, the platform Adarma's clients use to understand their risk and its analysts use to act on threats.",
 		highlights: [
-			'Built Socket Mission, which lets organisations prioritise threat scenarios, check their coverage, and adapt their defences',
+			'Built and led Socket Mission, managing a team of three developers through mentoring and one-to-ones. It lets organisations prioritise threat scenarios, check their coverage, and adapt their defences',
 			'Developed Chronos, a serverless AWS app (Step Functions, Lambda, Python) automating joiner, mover and leaver workflows across Freshdesk, Azure AD, Jamf and AWS audit reports',
-			'Managed a team of three developers working on Socket Mission, through mentoring and one-to-ones',
 			'Built key components in Python for the move from Splunk Phantom to an in-house solution'
 		],
 		stack: ['Svelte', 'TypeScript', 'Go', 'Python', 'PostgreSQL', 'AWS']
