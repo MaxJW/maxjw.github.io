@@ -81,5 +81,6 @@ The 2026 redesign of maxwilson.co.uk. Design reference: the "A1.2a" board on the
 - [x] Adarma on the CV (2026-12-09): the Socket Mission and team bullets merged into one, worded by Max's pick ("Built and led Socket Mission, managing a team of three developers…"); the headline no longer mentions the team
 - [x] Site's Adarma entry matches the CV (2026-12-09): the Socket Mission and team bullets merged into one; the site's headline is unchanged
 - [x] CV project summaries rewritten for recruiters (2026-12-09), picked by Max from options: what was built and how, rather than the site's user-facing pitch. Hyphenated words stay on one line on the CV, as on the site. Section gaps in print down to 6px to keep one page (1054px of 1062px)
-- [ ] Max to review the CV copy, the skills groups and the design, then approve committing and deploying
+- [x] Committed and deployed 2026-12-09 (`3945266`): cv.maxwilson.co.uk live (custom domain on the `maxwilson` Worker), `/cv` redirects there, security headers present, no phone number on the public page
+- [x] Contact links reordered for recruiters: email, phone (PDF only, placed after the email by `npm run cv`), LinkedIn, GitHub, website
 - [ ] Maybe later: a link from the portfolio to the CV; a blog (separate phase, once there are two or three posts)

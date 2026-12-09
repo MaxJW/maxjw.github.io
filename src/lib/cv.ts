@@ -28,11 +28,12 @@ export const headline = 'Full stack developer';
 export const location = 'Fife, Scotland';
 
 // The phone number is never published: `npm run cv` adds it to the PDF from CV_PHONE in .env.
+// Ways to reach Max first, then profiles, then the website. The PDF's phone number goes after the email.
 export const contact = [
-	{ label: 'maxwilson.co.uk', href: 'https://maxwilson.co.uk' },
 	{ label: 'me@maxwilson.co.uk', href: 'mailto:me@maxwilson.co.uk' },
+	{ label: 'linkedin.com/in/maxjwilson-1', href: 'https://linkedin.com/in/maxjwilson-1' },
 	{ label: 'github.com/MaxJW', href: 'https://github.com/MaxJW' },
-	{ label: 'linkedin.com/in/maxjwilson-1', href: 'https://linkedin.com/in/maxjwilson-1' }
+	{ label: 'maxwilson.co.uk', href: 'https://maxwilson.co.uk' }
 ];
 
 export const summary =

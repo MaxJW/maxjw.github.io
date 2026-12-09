@@ -161,7 +161,8 @@ try {
 			const list = document.querySelector('[data-contact]');
 			const item = document.createElement('li');
 			item.textContent = ${JSON.stringify(phone)};
-			list.insertBefore(item, list.children[2] ?? null);
+			const email = list.querySelector('a[href^="mailto:"]')?.closest('li');
+			list.insertBefore(item, email?.nextElementSibling ?? null);
 			return true;
 		})()`);
 	} else {
