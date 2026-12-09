@@ -7,6 +7,11 @@ const inlineScript = `<script>${[reveal, heroEntrance].map((source) => source.tr
 
 export const handle: Handle = ({ event, resolve }) =>
 	resolve(event, {
-		transformPageChunk: ({ html }) =>
-			html.replace(hydrationMarkers, '').replace('</body>', `${inlineScript}</body>`)
+		transformPageChunk: ({ html }) => {
+			const page = html.replace(hydrationMarkers, '');
+			// The CV has no animations, so it doesn't need the homepage's scripts.
+			return event.url.pathname.startsWith('/cv')
+				? page
+				: page.replace('</body>', `${inlineScript}</body>`);
+		}
 	});

@@ -6,9 +6,13 @@
 	"assets": {
 		"directory": "./build",
 		"binding": "ASSETS",
-		"not_found_handling": "404-page"
+		"not_found_handling": "404-page",
+		"run_worker_first": ["/", "/cv", "/cv/"]
 	},
 	"triggers": { "crons": ["17 5 * * *"] },
-	"routes": [{ "pattern": "maxwilson.co.uk", "custom_domain": true }],
+	"routes": [
+		{ "pattern": "maxwilson.co.uk", "custom_domain": true },
+		{ "pattern": "cv.maxwilson.co.uk", "custom_domain": true }
+	],
 	"observability": { "enabled": true }
 }
