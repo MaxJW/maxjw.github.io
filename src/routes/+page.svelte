@@ -12,26 +12,26 @@
 
 <svelte:head>
 	<link rel="preload" href={figtree} as="font" type="font/woff2" crossorigin="anonymous" />
-	<title>Max Wilson · Full stack developer</title>
+	<title>Max Wilson · Full stack software engineer</title>
 	<meta
 		name="description"
-		content="Max Wilson is a full stack developer in Fife, Scotland, building for web, iOS, Android and Linux desktop. Currently at Hertility Health."
+		content="Max Wilson is a full stack software engineer in Fife, Scotland, building for web, iOS, Android and Linux desktop. Currently at Hertility Health."
 	/>
 
-	<meta property="og:title" content="Max Wilson · Full stack developer" />
+	<meta property="og:title" content="Max Wilson · Full stack software engineer" />
 	<meta
 		property="og:description"
-		content="Full stack developer in Fife, Scotland, building for web, iOS, Android and Linux desktop. Currently at Hertility Health."
+		content="Full stack software engineer in Fife, Scotland, building for web, iOS, Android and Linux desktop. Currently at Hertility Health."
 	/>
 	<meta property="og:image" content="https://maxwilson.co.uk/meta-image.jpg" />
 	<meta property="og:url" content="https://maxwilson.co.uk" />
 	<meta property="og:type" content="website" />
 
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:title" content="Max Wilson · Full stack developer" />
+	<meta name="twitter:title" content="Max Wilson · Full stack software engineer" />
 	<meta
 		name="twitter:description"
-		content="Full stack developer in Fife, Scotland, building for web, iOS, Android and Linux desktop. Currently at Hertility Health."
+		content="Full stack software engineer in Fife, Scotland, building for web, iOS, Android and Linux desktop. Currently at Hertility Health."
 	/>
 	<meta name="twitter:image" content="https://maxwilson.co.uk/meta-image.jpg" />
 

@@ -28,7 +28,8 @@
 
 		<div class="meta">
 			<p class="settle late text-muted text-body sm:text-lead text-balance">
-				Full stack developer at <a href="https://hertilityhealth.com/">Hertility Health</a> · Fife, Scotland
+				Full stack software engineer at <a href="https://hertilityhealth.com/">Hertility Health</a> ·
+				Fife, Scotland
 			</p>
 			<nav id="hero-links" aria-label="Elsewhere" class="flex flex-wrap gap-2.5">
 				{#each links.filter((link) => link.hero) as link, i (link.href)}

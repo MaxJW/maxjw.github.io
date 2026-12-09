@@ -24,7 +24,7 @@ export interface CvProject {
 }
 
 export const name = 'Max Wilson';
-export const headline = 'Full stack developer';
+export const headline = 'Full stack software engineer';
 export const location = 'Fife, Scotland';
 
 // The phone number is never published: `npm run cv` adds it to the PDF from CV_PHONE in .env.
@@ -49,12 +49,12 @@ export const experience: CvRole[] = [
 		summary:
 			'Building the apps and dashboards behind at-home hormone tests, personalised reports and follow-up care.',
 		highlights: [
-			"Built two new backend services: an event-driven service for patients' health plans, and a serverless partner integration (AWS Lambda, SQS, DynamoDB).",
-			'Designed and built a real-time 3D virtual office from scratch (three.js, WebSockets, Node on AWS), replacing an existing subscription for the company.',
-			"Started the company's React component library, with Storybook, visual regression tests and automated releases. It is now used across the customer web app and the clinical dashboard.",
-			"Ran the company's AI training for all staff, and built the agent tools our engineers use to investigate bugs and write pull requests.",
-			"Owned the backend for a redesigned results report, which turns each patient's hormone test results into a personalised report.",
-			'Delivered five e-commerce launches in one month'
+			"Built two new backend services: an event-driven service for patients' health plans, serving over 100,000 API requests a month, and a serverless partner integration (AWS Lambda, SQS, DynamoDB)",
+			'Designed and built a real-time 3D virtual office from scratch (three.js, WebSockets, Node on AWS), replacing an existing subscription for the company',
+			"Started the company's React component library, now used in 5 production apps, with Playwright visual regression tests and automated releases in GitHub Actions",
+			'Ran mandatory AI training for all staff, and built the Claude Code plugins our engineers use to investigate bugs and write pull requests',
+			'Wrote the spec for and owned the backend of a redesigned results report, serving over 10,000 report views a month with an error rate under 0.03%',
+			'Shipped five e-commerce launches in one month, including a new clinical package taken from ticket to production in two working days'
 		],
 		stack: [
 			'TypeScript',
@@ -148,7 +148,13 @@ export const skills = [
 	{ group: 'Back end', items: ['Node', 'GraphQL', 'PostgreSQL', 'DynamoDB', 'Firebase'] },
 	{
 		group: 'Cloud and infrastructure',
-		items: ['AWS (Lambda, SQS, Step Functions)', 'Cloudflare Workers', 'Terraform']
+		items: [
+			'AWS (Lambda, SQS, Step Functions)',
+			'Cloudflare Workers',
+			'Terraform',
+			'GitHub Actions',
+			'Datadog'
+		]
 	},
 	{ group: 'Platforms', items: ['Shopify', 'Stripe'] }
 ];

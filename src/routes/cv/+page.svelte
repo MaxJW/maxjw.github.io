@@ -388,7 +388,7 @@
 		}
 
 		section {
-			margin-top: 6px;
+			margin-top: 5px;
 		}
 
 		.bullets li + li {
@@ -400,7 +400,7 @@
 		}
 
 		h2 {
-			margin-bottom: 3px;
+			margin-bottom: 2px;
 			font-size: 12px;
 		}
 
